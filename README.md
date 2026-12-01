@@ -162,7 +162,7 @@ devient une fonctionnalité en production le soir.
 </p>
 
 <h3 align="center">🌌 Mes contributions en 3D</h3>
-<img src="https://raw.githubusercontent.com/FredericIntechgabon/FredericIntechgabon/main/profile-3d-contrib/profile-night-green.svg" style="max-width:700px; width:90%;" alt="Contributions en 3D"/>
+<img src="./profile-3d-contrib/profile-night-green.svg" style="max-width:700px; width:90%;" alt="Contributions en 3D"/>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=FredericIntechgabon&show_icons=true&count_private=true&theme=github_dark&hide_border=true&title_color=00FFA6&icon_color=00FFA6" height="165" alt="Statistiques GitHub"/>
