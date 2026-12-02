@@ -45,14 +45,15 @@
 
 ## ⚡ À propos
 
-Je suis **Frédéric**, développeur full-stack basé au **Gabon** 🇬🇦.
-Je conçois et fais évoluer un **ERP utilisé tous les jours** : caisses, stocks, magasins, vente en ligne,
-livreurs, comptabilité, paie et RH.
+Je suis **Frédéric**, développeur full-stack basé au **Gabon** 🇬🇦, spécialisé dans les applications
+de gestion d'entreprise, le développement mobile et l'automatisation par l'IA.
+Je conçois et maintiens un **ERP en production** couvrant l'ensemble de la chaîne métier :
+points de vente, gestion des stocks, commerce en ligne, logistique de livraison, comptabilité, paie et ressources humaines.
 
-Mon approche : partir du terrain. Une demande d'un caissier ou d'un livreur le matin
-devient une fonctionnalité en production le soir.
+Ma démarche part des besoins réels des utilisateurs : je recueille les retours du terrain,
+je les traduis en solutions fiables et je les mets en production en cycles courts.
 
-> *Un bon logiciel, c'est celui que les gens utilisent sans y penser.*
+> *Un logiciel réussi est celui que l'on utilise sans même y penser.*
 
 </div>
 
