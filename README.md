@@ -66,19 +66,19 @@ devient une fonctionnalité en production le soir.
 <tr>
 
 <td align="center" width="33%">
-<img src="https://img.icons8.com/nolan/64/shop.png" alt="ERP"/>
+<img src="./icons/erp.svg" width="110" alt="ERP"/>
 <h4>ERP & caisse</h4>
 <p>Magasins, stocks, caisses, clôtures, comptes et banque centrale.</p>
 </td>
 
 <td align="center" width="33%">
-<img src="https://img.icons8.com/nolan/64/delivery.png" alt="Livraison"/>
+<img src="./icons/livraison.svg" width="110" alt="Livraison"/>
 <h4>Vente en ligne & livraison</h4>
 <p>Commandes Facebook / TikTok, espace livreur, suivi GPS, tickets.</p>
 </td>
 
 <td align="center" width="33%">
-<img src="https://img.icons8.com/nolan/64/chatbot.png" alt="IA"/>
+<img src="./icons/chat-ia.svg" width="110" alt="IA"/>
 <h4>Chat & agents IA</h4>
 <p>WhatsApp Business, Messenger, agents IA qui prennent les commandes.</p>
 </td>
