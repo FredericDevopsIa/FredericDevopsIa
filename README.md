@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Bannière animée -->
-<a href="https://github.com/FredericIntechgabon">
+<a href="https://github.com/FredericDevopsIa">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00FFA6&center=true&vCenter=true&width=950&lines=Fr%C3%A9d%C3%A9ric+%7C+D%C3%A9veloppeur+Full-Stack;ERP+%E2%80%A2+Vente+en+ligne+%E2%80%A2+Livraison;Next.js+%7C+TypeScript+%7C+PostgreSQL;Des+outils+qui+tournent+en+vrai%2C+chaque+jour.;Fait+au+Gabon+%F0%9F%87%AC%F0%9F%87%A6" alt="Bannière animée Frédéric"/>
 </a>
 
@@ -15,11 +15,11 @@
   Je conçois et développe des solutions logicielles sur mesure : un ERP qui pilote la gestion commerciale, la vente en ligne et la logistique de livraison.
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=FredericIntechgabon&label=Vues%20du%20profil&color=00FFA6&style=for-the-badge" alt="Vues du profil"/>
+<img src="https://komarev.com/ghpvc/?username=FredericDevopsIa&label=Vues%20du%20profil&color=00FFA6&style=for-the-badge" alt="Vues du profil"/>
 
 <p align="center">
-  <a href="https://github.com/FredericIntechgabon?tab=followers"><img src="https://img.shields.io/github/followers/FredericIntechgabon?style=for-the-badge&color=00FFA6&labelColor=0D1117" alt="Abonnés"/></a>
-  <a href="https://github.com/FredericIntechgabon"><img src="https://img.shields.io/badge/Profil-En%20production-00FFA6?style=for-the-badge&labelColor=0D1117" alt="En production"/></a>
+  <a href="https://github.com/FredericDevopsIa?tab=followers"><img src="https://img.shields.io/github/followers/FredericDevopsIa?style=for-the-badge&color=00FFA6&labelColor=0D1117" alt="Abonnés"/></a>
+  <a href="https://github.com/FredericDevopsIa"><img src="https://img.shields.io/badge/Profil-En%20production-00FFA6?style=for-the-badge&labelColor=0D1117" alt="En production"/></a>
   <a href="https://github.com/INTECH-GABON"><img src="https://img.shields.io/badge/INTECH-GABON-0A66C2?style=for-the-badge&labelColor=0D1117" alt="INTECH GABON"/></a>
 </p>
 
@@ -165,7 +165,7 @@ devient une fonctionnalité en production le soir.
 </picture>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=FredericIntechgabon&theme=github-dark-blue&hide_border=true&ring=00FFA6&fire=00FFA6&currStreakLabel=00FFA6" height="165" alt="Série de contributions"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=FredericDevopsIa&theme=github-dark-blue&hide_border=true&ring=00FFA6&fire=00FFA6&currStreakLabel=00FFA6" height="165" alt="Série de contributions"/>
 </p>
 
 </div>
