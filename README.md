@@ -12,7 +12,7 @@
 </h3>
 
 <p align="center">
-  Je construis l'ERP qui fait tourner les magasins, la vente en ligne et les livreurs d'<b>INTECH GABON</b>.
+  Je conçois et développe les solutions logicielles d'<b>INTECH GABON</b> : un ERP sur mesure qui pilote la gestion commerciale, la vente en ligne et la logistique de livraison.
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=FredericIntechgabon&label=Vues%20du%20profil&color=00FFA6&style=for-the-badge" alt="Vues du profil"/>
