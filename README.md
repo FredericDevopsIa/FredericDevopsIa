@@ -20,6 +20,7 @@
 <p align="center">
   <a href="https://github.com/FredericDevopsIa?tab=followers"><img src="https://img.shields.io/github/followers/FredericDevopsIa?style=for-the-badge&color=00FFA6&labelColor=0D1117" alt="Abonnés"/></a>
   <a href="https://github.com/FredericDevopsIa"><img src="https://img.shields.io/badge/Profil-En%20production-00FFA6?style=for-the-badge&labelColor=0D1117" alt="En production"/></a>
+  <a href="https://snapdofus.github.io/"><img src="https://img.shields.io/badge/Portfolio-snapdofus.github.io-FCD116?style=for-the-badge&labelColor=0D1117" alt="Portfolio"/></a>
   <a href="https://github.com/INTECH-GABON"><img src="https://img.shields.io/badge/INTECH-GABON-0A66C2?style=for-the-badge&labelColor=0D1117" alt="INTECH GABON"/></a>
 </p>
 
@@ -34,6 +35,7 @@
 - [Ma façon de travailler](#ma-facon-de-travailler)
 - [Projets](#projets)
 - [Activité](#activite)
+- [Me retrouver](#me-retrouver)
 
 ---
 
@@ -107,6 +109,16 @@ devient une fonctionnalité en production le soir.
 </td>
 
 <td align="center">
+<h3>📱 Mobile & design</h3>
+<img src="https://skillicons.dev/icons?i=flutter,dart,laravel,php,figma&theme=dark" alt="Mobile et design"/>
+<br><br>
+<b>Flutter • Dart • Laravel • PHP • UI/UX Figma</b>
+</td>
+
+</tr>
+<tr>
+
+<td align="center" colspan="2">
 <h3>🛠️ Outils & déploiement</h3>
 <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode&theme=dark" alt="Outils"/>
 <br><br>
@@ -167,6 +179,21 @@ devient une fonctionnalité en production le soir.
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=FredericDevopsIa&theme=github-dark-blue&hide_border=true&ring=00FFA6&fire=00FFA6&currStreakLabel=00FFA6" height="165" alt="Série de contributions"/>
 </p>
+
+</div>
+
+---
+
+<div align="center">
+
+<a id="me-retrouver"></a>
+
+## 🔗 Me retrouver
+
+Découvrez mes projets web et mobile sur mon portfolio.
+
+<a href="https://snapdofus.github.io/"><img src="https://img.shields.io/badge/Voir_mon_portfolio-FCD116?style=for-the-badge&logo=googlechrome&logoColor=0D1117" alt="Voir mon portfolio"/></a>
+<a href="https://github.com/FredericDevopsIa"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
 
 </div>
 
