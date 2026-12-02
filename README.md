@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00FFA6&center=true&vCenter=true&width=950&lines=Fr%C3%A9d%C3%A9ric+%7C+D%C3%A9veloppeur+Full-Stack;ERP+%E2%80%A2+Vente+en+ligne+%E2%80%A2+Livraison;Next.js+%7C+TypeScript+%7C+PostgreSQL;Des+outils+qui+tournent+en+vrai%2C+chaque+jour.;Fait+au+Gabon+%F0%9F%87%AC%F0%9F%87%A6" alt="Bannière animée Frédéric"/>
 </a>
 
-<h1 align="center">👨‍💻 Frédéric</h1>
+<h1 align="center">👨‍💻 Frédéric KOKOU ESSONE</h1>
 
 <h3 align="center">
 🧩 Développeur Full-Stack | 🏪 ERP & commerce | 🤖 Automatisation & IA
