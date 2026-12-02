@@ -157,15 +157,14 @@ devient une fonctionnalité en production le soir.
 
 ## 📈 Activité
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=FredericIntechgabon&bg_color=0D1117&color=00FFA6&line=00FFA6&point=FFFFFF&hide_border=true" width="100%" alt="Graphique d'activité"/>
-</p>
+<h3 align="center">👻 Pac-Man mange mes contributions</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./jeux/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./jeux/pacman-contribution-graph.svg">
+  <img src="./jeux/pacman-contribution-graph-dark.svg" width="100%" alt="Pac-Man mange mes contributions GitHub"/>
+</picture>
 
-<h3 align="center">🌌 Mes contributions en 3D</h3>
-<img src="./profile-3d-contrib/profile-night-green.svg" style="max-width:700px; width:90%;" alt="Contributions en 3D"/>
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=FredericIntechgabon&show_icons=true&count_private=true&theme=github_dark&hide_border=true&title_color=00FFA6&icon_color=00FFA6" height="165" alt="Statistiques GitHub"/>
   <img src="https://github-readme-streak-stats.herokuapp.com?user=FredericIntechgabon&theme=github-dark-blue&hide_border=true&ring=00FFA6&fire=00FFA6&currStreakLabel=00FFA6" height="165" alt="Série de contributions"/>
 </p>
 
